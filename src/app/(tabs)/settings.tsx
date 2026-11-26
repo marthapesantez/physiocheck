@@ -1,9 +1,14 @@
 import { StyleSheet, Text, View } from "react-native";
+import PhysioNativeModule from "../../../modules/physio-native/src/PhysioNativeModule";
 
 export default function Settings() {
+  const info = PhysioNativeModule.getDeviceInfo();
   return (
     <View style={styles.container}>
-      <Text>Ajustes</Text>
+      <Text>{PhysioNativeModule.hello()}</Text>
+      <Text>
+        Modelo: {info.model} · Android API {info.apiLevel}
+      </Text>
     </View>
   );
 }

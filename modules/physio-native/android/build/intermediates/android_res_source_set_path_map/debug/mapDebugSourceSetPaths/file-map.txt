@@ -1,0 +1,9 @@
+expo.modules.physionative.physio-native-pngs-0 /Users/Personal/physiocheck/modules/physio-native/android/build/generated/res/pngs/debug
+expo.modules.physionative.physio-native-updated_navigation_xml-1 /Users/Personal/physiocheck/modules/physio-native/android/build/generated/updated_navigation_xml/debug
+expo.modules.physionative.physio-native-mergeDebugResources-2 /Users/Personal/physiocheck/modules/physio-native/android/build/intermediates/incremental/debug/mergeDebugResources/merged.dir
+expo.modules.physionative.physio-native-mergeDebugResources-3 /Users/Personal/physiocheck/modules/physio-native/android/build/intermediates/incremental/debug/mergeDebugResources/stripped.dir
+expo.modules.physionative.physio-native-debug-4 /Users/Personal/physiocheck/modules/physio-native/android/build/intermediates/merged_res/debug/mergeDebugResources
+expo.modules.physionative.physio-native-debug-5 /Users/Personal/physiocheck/modules/physio-native/android/build/intermediates/packaged_res/debug/packageDebugResources
+expo.modules.physionative.physio-native-debug-6 /Users/Personal/physiocheck/modules/physio-native/android/src/debug/res
+expo.modules.physionative.physio-native-main-7 /Users/Personal/physiocheck/modules/physio-native/android/src/main/res
+gradleHome-0 /Users/Personal/.gradle

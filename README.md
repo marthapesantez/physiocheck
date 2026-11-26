@@ -54,3 +54,73 @@ Join our community of developers creating universal apps.
 
 - [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
 - [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+
+# PhysioCheck
+
+App móvil de check-in diario de bienestar. La persona registra su nivel de
+dolor, las zonas afectadas, su energía y su ánimo, y consulta su evolución.
+Está pensada como base para compartir un resumen con un fisioterapeuta.
+
+> Proyecto de portafolio en desarrollo. No es un dispositivo médico y no
+> ofrece diagnóstico ni tratamiento.
+
+## Capturas
+
+| Check-in | Historial |
+|---|---|
+| ![Check-in](docs/screenshots/checkin.png) | ![Historial](docs/screenshots/history.png) |
+
+## Qué hace hoy
+
+- Check-in diario: dolor (0-10), zonas del cuerpo, energía, ánimo y notas
+- Historial con lista y gráfico de dolor de los últimos 7 registros
+- Datos guardados en el dispositivo (sin cuenta, sin servidor)
+
+## Stack
+
+- React Native con Expo y TypeScript
+- Expo Router (navegación por pestañas)
+- AsyncStorage para persistencia local
+- ESLint y Prettier
+
+## Estructura
+
+```
+src/
+├── app/         pantallas y rutas
+├── components/  piezas de interfaz reutilizables
+├── hooks/       estado y lógica (useCheckIns)
+├── storage/     lectura y escritura de datos
+├── types/       tipos de TypeScript
+├── constants/   listas fijas
+└── utils/       funciones auxiliares
+```
+
+## Decisiones de diseño
+
+- **Gráfico hecho con `View`:** sin librerías externas, para controlar la
+  accesibilidad. El gráfico se anuncia como una sola imagen con un resumen
+  en texto para lectores de pantalla.
+- **Accesibilidad:** botones de al menos 48 dp, encabezados marcados,
+  etiquetas descriptivas y pruebas con TalkBack.
+- **Almacenamiento local:** por privacidad, los datos de salud no salen
+  del teléfono en esta etapa.
+
+## Limitaciones conocidas
+
+- AsyncStorage no cifra los datos. Mejora prevista: almacenamiento cifrado.
+
+## Cómo ejecutarlo
+
+```bash
+npm install
+npx expo start
+```
+
+## Hoja de ruta
+
+- [ ] Módulo nativo en Kotlin: autenticación biométrica
+- [ ] Módulo nativo en Kotlin: contador de pasos
+- [ ] Pruebas con Jest y flujo de extremo a extremo con Maestro
+- [ ] Almacenamiento cifrado
+- [ ] Resumen semanal para el fisioterapeuta
