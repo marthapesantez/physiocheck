@@ -15,6 +15,8 @@ import ZoneChip from "../../components/ZoneChip";
 import { ZONES } from "../../constants/zones";
 import { saveCheckIn } from "../../storage/checkins";
 import type { CheckIn as CheckInType } from "../../types/checkin";
+import PhysioNativeModule from "../../../modules/physio-native/src/PhysioNativeModule";
+
 
 export default function CheckIn() {
   const [pain, setPain] = useState<number | null>(null);
@@ -45,6 +47,7 @@ export default function CheckIn() {
     };
     try {
       await saveCheckIn(checkIn);
+      PhysioNativeModule.setLastCheckIn(checkIn.date);
       Alert.alert("Check-in guardado");
       setPain(null);
       setZones([]);
